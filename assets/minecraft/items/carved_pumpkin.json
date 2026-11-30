@@ -161,6 +161,61 @@
           "type": "model",
           "model": "mccit:item/hats/santa_hat"
         }
+      },
+      {
+        "when": {
+          "floats": [
+            15
+          ]
+        },
+        "model": {
+          "type": "model",
+          "model": "mccit:item/hats/cat_ears_black"
+        }
+      },
+      {
+        "when": {
+          "floats": [
+            16
+          ]
+        },
+        "model": {
+          "type": "model",
+          "model": "mccit:item/hats/cat_ears_cream"
+        }
+      },
+      {
+        "when": {
+          "floats": [
+            17
+          ]
+        },
+        "model": {
+          "type": "model",
+          "model": "mccit:item/hats/cat_ears_orange"
+        }
+      },
+      {
+        "when": {
+          "floats": [
+            18
+          ]
+        },
+        "model": {
+          "type": "model",
+          "model": "mccit:item/hats/cat_ears_pink"
+        }
+      },
+      {
+        "when": {
+          "floats": [
+            19
+          ]
+        },
+        "model": {
+          "type": "model",
+          "model": "mccit:item/hats/cat_ears_white"
+        }
       }
     ]
   }
