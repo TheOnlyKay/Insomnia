@@ -150,6 +150,17 @@
           "type": "model",
           "model": "mccit:item/hats/nether_dragon"
         }
+      },
+      {
+        "when": {
+          "floats": [
+            14
+          ]
+        },
+        "model": {
+          "type": "model",
+          "model": "mccit:item/hats/santa_hat"
+        }
       }
     ]
   }
