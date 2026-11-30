@@ -128,6 +128,28 @@
           "type": "model",
           "model": "mccit:item/hats/baby_dragon"
         }
+      },
+      {
+        "when": {
+          "floats": [
+            12
+          ]
+        },
+        "model": {
+          "type": "model",
+          "model": "mccit:item/hats/overworld_dragon"
+        }
+      },
+      {
+        "when": {
+          "floats": [
+            13
+          ]
+        },
+        "model": {
+          "type": "model",
+          "model": "mccit:item/hats/nether_dragon"
+        }
       }
     ]
   }
